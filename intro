@@ -1,0 +1,31 @@
+# 🐍 Python Mini Projects (30 Projects)
+
+A collection of **30 mini Python projects** built using core libraries and modules. These cover a wide range of practical applications – ideal for beginners and intermediate Python learners.
+
+## 🚀 Project Highlights
+
+- ✅ Face Detection using OpenCV  
+- ✅ File Manager & Screen Recorder  
+- ✅ PDF to Word/Docx & vice versa  
+- ✅ Email Sender & Instagram Bot  
+- ✅ Watermarking Images & Videos  
+- ✅ Typing Speed Tester  
+- ✅ Tic-Tac-Toe Game  
+- ✅ Weather App, Digital Clock, and more
+
+## 📁 How to Use
+
+1. Clone the repo  
+2. Open any `.py` file in your Python IDE  
+3. Follow the comments or instructions in code  
+4. Install required packages (`pip install -r requirements.txt` if available)
+
+## 🎯 Who It's For
+
+- Python beginners building mini-projects  
+- Students or hobbyists exploring real-world use cases  
+- Anyone looking to sharpen Python skills with hands-on examples
+
+---
+
+⭐ **Star** this repository if you find it useful!
