@@ -1,0 +1,13 @@
+from pikepdf import Pdf, Name, PdfImage
+
+old_pdf =Pdf.open("23108369_Syed Haider Ali-Szabist-isb.pdf.4.pdf")
+
+page_1 = old_pdf.pages[0]
+
+# print(list(page_1.images.keys()))
+
+raw_image = page_1.images['/IM8']
+
+pdf_image = PdfImage(raw_image)
+
+pdf_image.extract_to(fileprefix="testttt1")
